@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "319114494562",
+    "project_id": "collaborative-ownership",
+    "storage_bucket": "collaborative-ownership.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:319114494562:android:ff734195bf07995439c73b",
+        "android_client_info": {
+          "package_name": "com.itera.collaborativeownership"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyfr1xVQAWpZCuEyQKS8FGjl07V-_HHlo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
